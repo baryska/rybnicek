@@ -70,6 +70,9 @@ const AdventMapComponent = ({ currentDate }: AdventMapComponentProps) => {
   // Correct order of locations for the solution
   const correctOrder = [6, 13, 15, 5, 10, 16, 20, 12, 18, 3, 14, 9, 2, 7, 4, 22, 1, 8, 21, 17, 19, 23, 11, 24];
 
+  // The correct order is revealed on Christmas Eve, i.e. once window 24 is visible
+  const isOrderRevealed = visibleLocations.some((loc) => loc.number === 24);
+
   // Shuffle locations with fixed seed for consistent order
   const shuffledLocations = shuffleWithSeed(allLocationsMetadata, 5000);
 
@@ -246,7 +249,7 @@ const AdventMapComponent = ({ currentDate }: AdventMapComponentProps) => {
             <div className={styles.collectedLettersHeader}>
               <h2 className={styles.collectedLettersTitle}>Sesbíraná písmena</h2>
               <div style={{ display: 'flex', gap: '0.5rem' }}>
-                <button
+                {isOrderRevealed && <button
                   onClick={() => setShowSortedLetters(!showSortedLetters)}
                   style={{
                     background: showSortedLetters ? '#4a7c59' : '#5a9168',
@@ -264,7 +267,7 @@ const AdventMapComponent = ({ currentDate }: AdventMapComponentProps) => {
                   onMouseLeave={(e) => e.currentTarget.style.background = showSortedLetters ? '#4a7c59' : '#5a9168'}
                 >
                   {showSortedLetters ? 'Skrýt tajenku' : 'Zobrazit tajenku'}
-                </button>
+                </button>}
                 <button
                   onClick={handleClearAllLetters}
                   className={styles.clearLettersButton}
@@ -300,7 +303,7 @@ const AdventMapComponent = ({ currentDate }: AdventMapComponentProps) => {
           </div>
         )}
 
-        <div className={styles.collectedLettersSection}>
+        {isOrderRevealed && <div className={styles.collectedLettersSection}>
           <h2 className={styles.collectedLettersTitle}>Správné pořadí písmen</h2>
           <p className={styles.collectedLettersHint}>
             Pro ty, kdo vyplňovali adventní kalendář na papíře
@@ -329,7 +332,7 @@ const AdventMapComponent = ({ currentDate }: AdventMapComponentProps) => {
               </span>
             ))}
           </div>
-        </div>
+        </div>}
 
         <AdventSubmitForm />
         <div className={pageStyles.instructionsLinkContainer}>

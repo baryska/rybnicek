@@ -157,7 +157,6 @@ const AdventSubmitForm = () => {
       {status === "sent" && <p style={{ color: "green" }}>✅ Odesláno!</p>}
       {status === "error" && <p style={{ color: "red" }}>❌ Chyba při odesílání.</p>}
     </div>
-    <p style={{ textAlign: 'center', color: '#dfdbd3' }}>Projekt byl podpořen Nadací Via z programu Místo, kde žijeme.</p>
     <div className={crosswordStyles.logosWrapper}>
           <div className={crosswordStyles.logoContainer}>
             <Link href="/" rel="noopener noreferrer" aria-label="Homepage">
@@ -165,11 +164,11 @@ const AdventSubmitForm = () => {
             </Link>
           </div>
           <Socials />
-          <div className={crosswordStyles.logoContainer}>
+          {/* <div className={crosswordStyles.logoContainer}>
             <a href="https://www.nadacevia.cz" target="_blank" rel="noopener noreferrer" aria-label="Nadace Via">
               <Image src="/bile-logo-via.png" alt="Logo" width={150} height={80} className={crosswordStyles.logo} />
             </a>
-          </div>
+          </div> */}
         </div>
         <div className={crosswordStyles.logosWrapper_mobile}>
           <Socials />
@@ -177,11 +176,11 @@ const AdventSubmitForm = () => {
             <Link href="/" rel="noopener noreferrer" aria-label="Homepage">
               <Image src="/logo_orange.svg" alt="Logo" width={100} height={100} className={crosswordStyles.logo} style={{ marginLeft: '0.8rem' }} />
             </Link>
-            <div className={crosswordStyles.logoContainer}>
+            {/* <div className={crosswordStyles.logoContainer}>
               <a href="https://www.nadacevia.cz" target="_blank" rel="noopener noreferrer" aria-label="Nadace Via">
                 <Image src="/bile-logo-via.png" alt="Logo" width={150} height={80} className={crosswordStyles.logo} style={{ marginLeft: '0.5rem' }} />
               </a>
-            </div>
+            </div> */}
           </div>
         </div>
         </>

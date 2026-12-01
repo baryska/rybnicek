@@ -3,20 +3,28 @@ export interface AdventLocation {
   position: [number, number];
   name: string;
   description: string[];
-  revealDate: string; // Format: "2025-12-01"
+  revealDate: string; // Format: "2026-12-01"
 }
 
 export const adventLocations: AdventLocation[] = [
+
+   {
+    name: "Městská knihovna",
+    position: [49.9672828, 14.0703078],
+    number: 1,
+    description: [],
+    revealDate: "2026-12-01",
+  },
   {
     name: "NEJenBistro",
     position: [49.9575986, 14.0764997],
-    number: 1,
+    number: 10,
     description: ['<strong>Prvního prosince můžete zajít do NEJenBistra na kávu s kremrolí za speciální cenu.</strong>',
       '<strong>A v závěrečném slosování se můžete těšit na krabičku cukroví.</strong>',
       'NEJenBistro je součástí <strong>Sociálního podniku Klubák</strong>, který už od roku 2016 vytváří <strong>chráněná pracovní místa</strong> pro dospělé se zdravotním znevýhodněním, pečující osoby i další lidi jinak znevýhodněné na trhu práce v našem regionu. Klubák navazuje na práci organizace Klubíčko Beroun a dává příležitost těm, kteří prošli tréninkovým pracovištěm, aby se „vyklubali“ do samostatnosti a mohli pracovat třeba v pekárně, kuchyni nebo bistru.',
       'Letos se NEJenBistro stává prvním podnikem, který rozsvítí své adventní okno, a právě u jejich jedničky můžete najít i první písmenko do tajenky Sousedského adventního kalendáře.',
     ],
-    revealDate: "2025-12-01",
+    revealDate: "2026-12-10",
   },
   {
     name: "Pekárna Just Bake",
@@ -27,7 +35,7 @@ export const adventLocations: AdventLocation[] = [
       'Zastavte se na <strong>kváskový chleba, české rohlíky, loupáky, koláčky a skvělou kávu z pražírny Charisma</strong>.',
       '<strong>Pekárna Just Bake věnuje do závěrečného slosování poukázku na jejich řemeslné dobroty.</strong>'
     ],
-    revealDate: "2025-12-02",
+    revealDate: "2026-12-02",
   },
   {
     name: "Hračky Trojánek",
@@ -43,7 +51,7 @@ brigádu ke mě chodí už i moje dcery.`,
 `Těšíme se na vaši návštěvu a přejeme vám krásný advent a vánoční svátky.`,
 `Za celý  kolektiv hračkářství
  Miroslava Trojanová`],
-    revealDate: "2025-12-03",
+    revealDate: "2026-12-03",
   },
   {
     name: "Kavárna Štastná Koza",
@@ -54,7 +62,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Do sousedského adventního kalendáře jsme se zapojili, protože věříme, že akce tohoto typu nás <strong>drží pospolu</strong>. Chceme být jedním z těch míst, kde se lidé setkávají, kam přijdou se svými radostmi i starostmi na něco dobrého, místem útulným a otevřeným pro všechny.',
       '<strong>Do závěrečného slosování věnujeme poukázku do našeho Barevného bistra.</strong>'
     ],
-    revealDate: "2025-12-04",
+    revealDate: "2026-12-04",
   },
   {
     name: "Bonté Gelatrie",
@@ -66,7 +74,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'V jedinečných historických prostorách nabízí také <strong>domácí zákusky</strong>, které jsou pečlivě připravovány, aby doplnily chuť zmrzliny, osvěžující <strong>limonády</strong> z čerstvých surovin, <strong>skvělou italskou kávu</strong> a také <strong>sklenku vína</strong> pro chvíle pohody a relaxace.',
       '<strong>V závěrečném slosování se můžete těšit na voucher na 10 zmrzlin!</strong>'
     ],
-    revealDate: "2025-12-05",
+    revealDate: "2026-12-05",
   },
   {
     name: "Zajíčkův mlýn",
@@ -81,7 +89,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Jestliže návštěvu nestíháte, nezoufejte. Příští prohlídkový den bude zase v lednu! O prohlídkách informujeme na našich sociálních sítích, nebo nám můžete napsat mail na <strong>info@zajickuvmlyn.cz</strong>.',
       'Těšíme se na viděnou a přejeme krásné Vánoce a jen to nejlepší v novém roce!',
     ],
-    revealDate: "2025-12-06",
+    revealDate: "2026-12-06",
   },
   {
     name: "Restaurace Český Dvůr",
@@ -91,7 +99,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Na čepu nabízíme <strong>klasická, ale i speciální piva</strong>, na jejichž kvalitě si velmi zakládáme. Příjemný a profesionální servis je pro nás velmi důležitý, protože spokojený zákazník je ten, který se rád vrací. Těšíme se na Vaši návštěvu!',
       '<strong>Do závěrečného slosování věnuje restaurace Český dvůr poukázku na konzumaci.</strong>'
     ],
-    revealDate: "2025-12-07",
+    revealDate: "2026-12-07",
   },
   {
     name: "Antikvariát Tisíc a jedna kniha",
@@ -106,7 +114,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Roman Balog',
       '<strong>Antikvariát Tisíc a jedna kniha věnuje do závěrečného slosování poukázky na krásné knihy z jejich nabídky.</strong>'
     ],
-    revealDate: "2025-12-08",
+    revealDate: "2026-12-08",
   },
   {
     name: "Bonté Gourmeterie",
@@ -116,7 +124,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Máme velkou radost, že jsme se mohli zapojit do sousedského adventního kalendáře, protože věříme, že akce tohoto typu nás drží pospolu. Rádi vás u nás přivítáme v tomto milém předvánočním čase.',
       '<strong>Do závěrečného slosování věnujeme dárkový poukaz na nákup u nás.</strong>'
     ],
-    revealDate: "2025-12-09",
+    revealDate: "2026-12-09",
   },
   {
     name: "Městská knihovna",
@@ -129,7 +137,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Jarmark se koná v <strong>hlavní budově v Kasárnách od 10 do 18 hodin a vstup je zdarma.</strong>',
       '<strong>Stejně jako v Letní berounské šifrovačce věnuje i do slosování Adventního kalendáře Městská Knihovna Beroun poukazy na celoroční vstup. </strong>'
     ],
-    revealDate: "2025-12-10",
+    revealDate: "2026-12-10",
   },
   {
     name: "Galanterie U Bílé růže",
@@ -140,7 +148,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Pro každého luštitele Sousedského adventního kalendáře máme u pokladny připravený malý dárek.',
       '<strong>Do závěrečného slosování věnujeme poukázku na zboží z našeho obchodu.</strong>'
     ],
-    revealDate: "2025-12-11",
+    revealDate: "2026-12-11",
   },
   {
     name: "Kafe Květiny",
@@ -152,7 +160,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Společně s kavárnou, kterou vede jeho partner <strong>Miroslav Podrazil</strong>, vybudovali inspirativní místo, jehož hlavní filozofií je nabídnout různorodé klientele různorodý sortiment v té nejlepší kvalitě.',
       'Není divu, že toto kouzelné místo s nepřehlédnutelnou výlohou udávající trend sezony, si vybudovalo renomé nejenom v domovském Berouně.',
     ],
-    revealDate: "2025-12-12",
+    revealDate: "2026-12-12",
   },
   {
     name: "Papírnictví, razítka & tiskopisy Laduš",
@@ -166,7 +174,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Přejeme všem krásné prožití vánočních svátků. Hodně zdraví, štěstí, lásky a pohody v novém roce 2026.',
       '<strong>Papírnictví Laduš věnuje do závěrečného slosování poukázku.</strong>'
     ],
-    revealDate: "2025-12-13",
+    revealDate: "2026-12-13",
   },
   {
     name: "Jaki Sushi House",
@@ -179,7 +187,7 @@ brigádu ke mě chodí už i moje dcery.`,
       '<strong>Jako poděkování všem našim zákazníkům nabízíme do závěrečného slosování 2 předkrmy zdarma.</strong>',
       'Vážíme si každé návštěvy a těšíme se, že vám budeme moci dál servírovat <strong>to nejlepší z naší kuchyně.</strong>',
     ],
-    revealDate: "2025-12-14",
+    revealDate: "2026-12-14",
   },
   {
     name: "Vinotéka Semrád",
@@ -191,7 +199,7 @@ brigádu ke mě chodí už i moje dcery.`,
       '<strong>Kornout těchto dobrot věnujeme i do závěrečného slosování.</strong>',
       'Rádi vás u nás přivítáme v tomto milém předvánočním čase.'
     ],
-    revealDate: "2025-12-15",
+    revealDate: "2026-12-15",
   },
   {
     name: "Muzeum berounské keramiky",
@@ -204,7 +212,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Muzeum sídlí v <strong>Reinovském domě</strong> z počátku 18. století, který navazuje na středověké opevnění a zahrnuje i pozůstatek strážní věže.',
       'Provozovatelem muzea je Městské kulturní centrum Beroun.'
     ],
-    revealDate: "2025-12-16",
+    revealDate: "2026-12-16",
   },
   {
     name: "Autoservis Drupol",
@@ -216,7 +224,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Ve všech pobočkách provádíme kompletní záruční i pozáruční servis všech vozidel Škoda, měření emisí či pneuservis.',
       '<strong>Do závěrečného slosování věnujeme drobné dárky.</strong>'
     ],
-    revealDate: "2025-12-17",
+    revealDate: "2026-12-17",
   },
   {
     name: "Jiná káva",
@@ -227,7 +235,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Kromě poctivého jídla a pití, je Jiná káva <strong>malou galerií</strong>, ve které se každý měsíc střídají výstavy obrazů či fotografií. Je místem pravidelných koncertů hudby různých žánrů i filmových festivalů. Je <strong>tréninkovým pracovištěm pro lidi, kteří si potřebují obnovit či prohloubit sociální a pracovní dovednosti</strong>.',
       'Jiná káva je sice sociální službou, ale rozhodně nespoléháme na to, že k nám zákazníci budou chodit kvůli charitě. Naopak, je pro nás výzvou dělat gastronomii co nejprofesionálněji. '
     ],
-    revealDate: "2025-12-18",
+    revealDate: "2026-12-18",
   },
   {
     name: "Markonky Roell",
@@ -242,7 +250,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Všem účastníkům Sousedského adventního kalendáře přeji krásné Vánoce a těším se s vámi na viděnou v novém roce.',
       '<strong>Ve slosování se můžete těšit na krabičku makronek</strong>'
     ],
-    revealDate: "2025-12-19",
+    revealDate: "2026-12-19",
   },
   {
     name: "Restaurace Zagor",
@@ -260,7 +268,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Děti dostanou <strong>hot dog zdarma</strong> a tátové a mámy si koupí pivko.',
       '<strong>Do závěrečného slosování věnujeme poukaz na konzumaci v hodnotě 500 Kč.</strong> ' ,
     ],
-    revealDate: "2025-12-20",
+    revealDate: "2026-12-20",
   },
   {
     name: "Barrande",
@@ -274,7 +282,7 @@ brigádu ke mě chodí už i moje dcery.`,
       '<strong>Do závěrečného slosování věnujeme poukaz na útratu v Barrande.</strong>'
 
     ],
-    revealDate: "2025-12-21",
+    revealDate: "2026-12-21",
   },
   {
     name: "Bistro U sýkorky",
@@ -287,7 +295,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'O kuchyni se stará zkušený kuchař Lukáš Holý, který má cit pro jednoduchost a čisté chutě, přitom však nechybí jemné moderní doteky. V kuchyni se pravidelně střídá se svým kolegou Jakubem Snebergerem, jehož přístup je stejně poctivý a osobitý.',
       'Bistro nabízí především snídaně a brunche - má otevřeno od 8 do 16:30. '
     ],
-    revealDate: "2025-12-22",
+    revealDate: "2026-12-22",
   },
   {
     name: "Masna Alfery",
@@ -300,7 +308,7 @@ brigádu ke mě chodí už i moje dcery.`,
       'Místní řemeslo. Poctivá práce. Lidi, kteří dělají řemeslo naplno a srdcem. V Berouně je takových míst hodně a řeznictví pana Alferyho k nim rozhodně patří.',
       '<strong>Do závěrečného slosování věnujeme dárkový poukaz na nákup u nás.</strong>'
     ],
-    revealDate: "2025-12-23",
+    revealDate: "2026-12-23",
   },
   {
     name: "Radnice",
@@ -311,6 +319,6 @@ brigádu ke mě chodí už i moje dcery.`,
       '<strong>Písmeno najdete v okně v přízemí pod rozsvíceným číslem.</strong>',
       'Děkujeme všem, kteří byli součástí letošního adventu. Za otevřenost, spolupráci i chuť být spolu. Přejeme klidné svátky a dobrý nový rok, ve kterém bude sousedství dál růst.'
     ],
-    revealDate: "2025-12-24",
+    revealDate: "2026-12-24",
   },
 ];
