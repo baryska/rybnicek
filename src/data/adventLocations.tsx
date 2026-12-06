@@ -77,7 +77,8 @@ export const adventLocations: AdventLocation[] = [
       'Jiná káva nabízí <strong>vegetariánskou kuchyni, denní menu, vlastní dezerty, limonády, kvalitní kávu a dobré pivo</strong>.',
       'V Jiné kávě ale velmi snadno občerstvíte i ducha. Funguje totiž jako <strong>místo setkávání, výstav, koncertů a besed</strong>.',
       'Místo slouží také jako <strong>tréninkové pracoviště</strong> pro lidi, kteří si obnovují nebo rozvíjejí pracovní a sociální dovednosti.',
-      'Jiná káva je sociální službou, kterou provozuje organizace Lomikámen, z.ú., zároveň si zakládá na profesionální gastronomii, personál se pravidelně vzdělává a všichni chtějí být dobrými hostiteli.'
+      'Jiná káva je sociální službou, kterou provozuje organizace Lomikámen, z.ú., zároveň si zakládá na profesionální gastronomii, personál se pravidelně vzdělává a všichni chtějí být dobrými hostiteli.',
+      'Do letošního slosování věnovala Jiná káva <strong>poukázku na kulturní akci z programu na rok 2027 pro dvě osoby</strong>'
     ],
     revealDate: "2026-12-05",
   },
