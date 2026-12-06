@@ -85,16 +85,23 @@ export const adventLocations: AdventLocation[] = [
     name: "Bistro U Sýkorky",
     position: [49.9638125, 14.0704561],
     number: 6,
-    description: [],
+    description: ['Jak píše paní Petra na svých stránkách, <strong>bistro U Sýkorky je malé místo s velkým srdcem</strong>. Přímo v centru Berouna je tu pro nás už rok a my jsme rádi, že se i letos zapojí do Rybníčkového adventního kalendáře.',
+      'Ať jdete do „Sýkorky“ jen tak na něco malého s kamarádkou, na rande nebo na delší brunch s rodinou, nemůžete se splést. V bistru nabízejí <strong>skvělou gastronomii, krásné prostředí</strong> a obsluhuje vás milý personál, nebo samotná paní majitelka.',
+      'Vychutnejte si pravou vánoční atmosféru a zastavte se tu třeba při svém lovu písmenek do vánoční tajenky.',
+      // TODO: doplnit cenu – v tabulce zatím „....“
+      // '<strong>Do závěrečného slosování věnuje bistro U Sýkorky …</strong>',
+    ],
     revealDate: "2026-12-06",
   },
   {
-    name: "Restaurace Český Dvůr",
-    position: [49.9634544, 14.0730931],
+    name: "Autosalon Drupol",
+    position: [49.9624367, 14.0763128],
     number: 7,
-    description: ['Restaurace Český Dvůr je zasazena v samém centru města Berouna. Vaříme pro Vás <strong>poctivou českou kuchyni</strong> v moderním i klasickém pojetí.',
-      'Na čepu nabízíme <strong>klasická, ale i speciální piva</strong>, na jejichž kvalitě si velmi zakládáme. Příjemný a profesionální servis je pro nás velmi důležitý, protože spokojený zákazník je ten, který se rád vrací. Těšíme se na Vaši návštěvu!',
-      '<strong>Do závěrečného slosování věnuje restaurace Český dvůr poukázku na konzumaci.</strong>'
+    description: ['Již podruhé se do adventního svícení Berounského rybníčku zapojuje <strong>autosalon DRUPOL</strong>, který letos rozsvítí číslo 7.',
+      'Až se vydáte na lov písmenka do naší adventní tajenky, můžete se rovnou zapojit i do jejich <strong>vánoční soutěže</strong>. Namalujte si vlastní vánoční ozdobu, zavěste ji na stromeček v autosalonu a zasoutěžte si o jeden ze <strong>tří poukazů na servis v hodnotě 1 000 Kč</strong>. Losování proběhne 22. prosince.',
+      // TODO: doplnit cenu – v tabulce zatím „…“
+      // '<strong>Do našeho adventního slosování DRUPOL věnuje …</strong>',
+      'Děkujeme celému týmu, že je i letos součástí našeho adventního putování Berounem!'
     ],
     revealDate: "2026-12-07",
   },
