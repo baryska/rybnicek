@@ -107,9 +107,21 @@ export const adventLocations: AdventLocation[] = [
     revealDate: "2026-12-07",
   },
   {
+    name: "Kafe Květiny",
+    position: [49.9643003, 14.0706681],
+    number: 8,
+    description: ['Vůně květin, kávy a něco navíc… ',
+      'V Berouně v Kostelní ulici můžete již přes deset let obdivovat <strong>příjemné, útulné, nevšední květinářství společně s neméně příjemnou kavárnou.</strong>',
+      'Za tímto projektem stojí sympatický mladý muž <strong>Jan Karnet</strong>, mistr florista, držitel mnoha ocenění ze svého oboru za profesionalitu, ale i kreativitu, který nezapře lásku ke květinám, přírodě, designu a poctivému řemeslu.',
+      'Společně s kavárnou, kterou vede jeho partner <strong>Miroslav Podrazil</strong>, vybudovali inspirativní místo, jehož hlavní filozofií je nabídnout různorodé klientele různorodý sortiment v té nejlepší kvalitě.',
+      'Není divu, že toto kouzelné místo s nepřehlédnutelnou výlohou udávající trend sezony, si vybudovalo renomé nejenom v domovském Berouně.',
+    ],
+    revealDate: "2026-12-08",
+  },
+  {
     name: "Antikvariát Tisíc a jedna kniha",
     position: [49.9627947, 14.0714794],
-    number: 8,
+    number: 9,
     description: ['Můj obchod vznikl z mé celoživotní lásky ke knihám. Odmala jsem četl hlavně dobrodružné knihy a postupně další a další žánry.',
       'Před lety jsem začal sbírat staré sběratelské knihy Karla Maye. S tím bylo spojené nakupování většího množství knih a obchodování na internetu.',
       'Antikvariát jsem otevřel po mém dlouholetém působení ve firmě která skončila a nastala otázka co dál.',
@@ -117,20 +129,19 @@ export const adventLocations: AdventLocation[] = [
       'Je to pro mě místo nejen k prodeji, ale i <strong>setkávání se se zajímavými lidmi a příběhy které dění okolo knih přináší.</strong>',
       'Přeji všem účastníkům tohoto Berounského svícení <strong>úžasné zážitky a krásný adventní čas.</strong>',
       'Roman Balog',
-      '<strong>Antikvariát Tisíc a jedna kniha věnuje do závěrečného slosování poukázky na krásné knihy z jejich nabídky.</strong>'
-    ],
-    revealDate: "2026-12-08",
-  },
-  {
-    name: "Bonté Gourmeterie",
-    position: [49.9638025, 14.0742128],
-    number: 9,
-    description: ['Bonté gourmeterie je malý obchůdek na berounském náměstí plný <strong>sýrů, vín, dobrot, farmářských výrobků i voňavého pečiva</strong>. V předvánočním čase se u nás můžete zahřát svařákem nebo kávou.',
-      'Máme velkou radost, že jsme se mohli zapojit do sousedského adventního kalendáře, protože věříme, že akce tohoto typu nás drží pospolu. Rádi vás u nás přivítáme v tomto milém předvánočním čase.',
-      '<strong>Do závěrečného slosování věnujeme dárkový poukaz na nákup u nás.</strong>'
     ],
     revealDate: "2026-12-09",
   },
+  // {
+  //   name: "Bonté Gourmeterie",
+  //   position: [49.9638025, 14.0742128],
+  //   number: 9,
+  //   description: ['Bonté gourmeterie je malý obchůdek na berounském náměstí plný <strong>sýrů, vín, dobrot, farmářských výrobků i voňavého pečiva</strong>. V předvánočním čase se u nás můžete zahřát svařákem nebo kávou.',
+  //     'Máme velkou radost, že jsme se mohli zapojit do sousedského adventního kalendáře, protože věříme, že akce tohoto typu nás drží pospolu. Rádi vás u nás přivítáme v tomto milém předvánočním čase.',
+  //     '<strong>Do závěrečného slosování věnujeme dárkový poukaz na nákup u nás.</strong>'
+  //   ],
+  //   revealDate: "2026-12-09",
+  // },
   {
     name: "Městská knihovna",
     position: [49.9672828, 14.0703078],
@@ -154,18 +165,6 @@ export const adventLocations: AdventLocation[] = [
       '<strong>Do závěrečného slosování věnujeme poukázku na zboží z našeho obchodu.</strong>'
     ],
     revealDate: "2026-12-11",
-  },
-  {
-    name: "Kafe Květiny",
-    position: [49.9643003, 14.0706681],
-    number: 12,
-    description: ['Vůně květin, kávy a něco navíc… ',
-      'V Berouně v Kostelní ulici můžete již přes deset let obdivovat <strong>příjemné, útulné, nevšední květinářství společně s neméně příjemnou kavárnou.</strong>',
-      'Za tímto projektem stojí sympatický mladý muž <strong>Jan Karnet</strong>, mistr florista, držitel mnoha ocenění ze svého oboru za profesionalitu, ale i kreativitu, který nezapře lásku ke květinám, přírodě, designu a poctivému řemeslu.',
-      'Společně s kavárnou, kterou vede jeho partner <strong>Miroslav Podrazil</strong>, vybudovali inspirativní místo, jehož hlavní filozofií je nabídnout různorodé klientele různorodý sortiment v té nejlepší kvalitě.',
-      'Není divu, že toto kouzelné místo s nepřehlédnutelnou výlohou udávající trend sezony, si vybudovalo renomé nejenom v domovském Berouně.',
-    ],
-    revealDate: "2026-12-12",
   },
   {
     name: "Papírnictví, razítka & tiskopisy Laduš",
