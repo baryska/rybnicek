@@ -132,16 +132,16 @@ export const adventLocations: AdventLocation[] = [
     ],
     revealDate: "2026-12-09",
   },
-  // {
-  //   name: "Bonté Gourmeterie",
-  //   position: [49.9638025, 14.0742128],
-  //   number: 9,
-  //   description: ['Bonté gourmeterie je malý obchůdek na berounském náměstí plný <strong>sýrů, vín, dobrot, farmářských výrobků i voňavého pečiva</strong>. V předvánočním čase se u nás můžete zahřát svařákem nebo kávou.',
-  //     'Máme velkou radost, že jsme se mohli zapojit do sousedského adventního kalendáře, protože věříme, že akce tohoto typu nás drží pospolu. Rádi vás u nás přivítáme v tomto milém předvánočním čase.',
-  //     '<strong>Do závěrečného slosování věnujeme dárkový poukaz na nákup u nás.</strong>'
-  //   ],
-  //   revealDate: "2026-12-09",
-  // },
+  {
+    name: "Bonté Gourmeterie",
+    position: [49.9638025, 14.0742128],
+    number: 13,
+    description: ['Bonté gourmeterie je malý obchůdek na berounském náměstí plný <strong>sýrů, vín, dobrot, farmářských výrobků i voňavého pečiva</strong>. V předvánočním čase se u nás můžete zahřát svařákem nebo kávou.',
+      'Máme velkou radost, že jsme se mohli zapojit do sousedského adventního kalendáře, protože věříme, že akce tohoto typu nás drží pospolu. Rádi vás u nás přivítáme v tomto milém předvánočním čase.',
+      '<strong>Do závěrečného slosování věnujeme dárkový poukaz na nákup u nás.</strong>'
+    ],
+    revealDate: "2026-12-13",
+  },
   {
     name: "Kaplička",
     position: [49.9713981, 14.0603550],
@@ -175,6 +175,20 @@ export const adventLocations: AdventLocation[] = [
       'Číslo a písmenko hledejte v blízkém okolí hospůdky. Je umístěno tak, aby se k němu dalo dostat, i když je hospůdka zavřená'
     ],
     revealDate: "2026-12-12",
+  },
+  {
+    name: "Barrande",
+    position: [49.9651383, 14.0723844],
+    number: 13,
+    description: ['Španělsko je naší vášní. Milujeme jeho otevřenost a vstřícnost, způsob stravování a hlavně vína. <strong>Kousek Španělska</strong> chceme nabídnout i vám v centru Berouna.',
+      'Dovážíme na český trh <strong>vína od menších, především rodinných vinařství z 15 vinařských oblastí Španělska</strong>. Jsme specialisté na Španělsko a je pro nás důležité znát prostředí i podmínky, ve kterých víno vzniklo.',
+      'Kromě vína nabízíme i točené pivo z pivovaru Trilobit. K pivu a vínu máme naše <strong>originální Tapas</strong>.',
+      'Každá část Španělska má svá typická tapas v závislosti na surovinách a zvyku. Mohou to být mističky, variace na bagetě či na špejli. V Barrande používáme styl, který je nám ze Španělska nejbližší, především oblastí Aragon, La Rioja, či Baskicka, kde se nazývají Pintxos.',
+      'V den, kdy rozsvítíme číslo adventního kalendáře, se u nás od 17.30 koná vánoční besídka s živou hudbou pro všechny naše příznivce!',
+      '<strong>Do závěrečného slosování věnujeme poukaz na útratu v Barrande.</strong>'
+
+    ],
+    revealDate: "2026-12-13",
   },
   {
     name: "Jaki Sushi House",
