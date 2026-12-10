@@ -165,18 +165,16 @@ export const adventLocations: AdventLocation[] = [
     revealDate: "2026-12-11",
   },
   {
-    name: "Papírnictví, razítka & tiskopisy Laduš",
-    position: [49.9636236, 14.0709056],
-    number: 13,
-    description: ['Papírnictví Laduš je <strong><rodinná firma, založena před 30 lety/strong> se stálými a spokojenými zákazníky (státní i soukromé organizace).',
-      'Nachází se v příjemném prostředí historického centra města Berouna.',
-      'Osobním přístupem a názornou ukázkou se snažíme zákazníkům zjednodušit či poradit s nákupy školních i kancelářských potřeb.',
-      'Mezi naše speciality patří i <strong>výroba razítek</strong>, které se věnujeme již od roku 1998, tisk vizitek a rozvozy zboží.',
-      'V minulém roce jsme otevřeli naši <strong>pobočku v nově rekonstruované nádražní hale Beroun</strong>.',
-      'Přejeme všem krásné prožití vánočních svátků. Hodně zdraví, štěstí, lásky a pohody v novém roce 2026.',
-      '<strong>Papírnictví Laduš věnuje do závěrečného slosování poukázku.</strong>'
+    name: "U Krobiána",
+    position: [49.9608861, 14.1304069],
+    number: 12,
+    description: ['Legendární hospůdka v srdci Českého Krasu, v krásné berounské čtvrti jménem Hostím.',
+      'Hostinský Jan Zykán udělal z hospůdkymísto, kam na debaty jezdí špičky české vědy, žurnalistiky i politiky. ',
+      'Vaří z regionálních surovin a drží se poctivého pohostinství.',
+      'Kulturní akce dělá většinou zadarmo - dobrovolné vstupné posílá na charitu.',
+      'Číslo a písmenko hledejte v blízkém okolí hospůdky. Je umístěno tak, aby se k němu dalo dostat, i když je hospůdka zavřená'
     ],
-    revealDate: "2026-12-13",
+    revealDate: "2026-12-12",
   },
   {
     name: "Jaki Sushi House",
