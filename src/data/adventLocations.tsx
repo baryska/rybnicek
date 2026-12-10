@@ -132,16 +132,16 @@ export const adventLocations: AdventLocation[] = [
     ],
     revealDate: "2026-12-09",
   },
-  {
-    name: "Bonté Gourmeterie",
-    position: [49.9638025, 14.0742128],
-    number: 13,
-    description: ['Bonté gourmeterie je malý obchůdek na berounském náměstí plný <strong>sýrů, vín, dobrot, farmářských výrobků i voňavého pečiva</strong>. V předvánočním čase se u nás můžete zahřát svařákem nebo kávou.',
-      'Máme velkou radost, že jsme se mohli zapojit do sousedského adventního kalendáře, protože věříme, že akce tohoto typu nás drží pospolu. Rádi vás u nás přivítáme v tomto milém předvánočním čase.',
-      '<strong>Do závěrečného slosování věnujeme dárkový poukaz na nákup u nás.</strong>'
-    ],
-    revealDate: "2026-12-13",
-  },
+  // {
+  //   name: "Bonté Gourmeterie",
+  //   position: [49.9638025, 14.0742128],
+  //   number: 13,
+  //   description: ['Bonté gourmeterie je malý obchůdek na berounském náměstí plný <strong>sýrů, vín, dobrot, farmářských výrobků i voňavého pečiva</strong>. V předvánočním čase se u nás můžete zahřát svařákem nebo kávou.',
+  //     'Máme velkou radost, že jsme se mohli zapojit do sousedského adventního kalendáře, protože věříme, že akce tohoto typu nás drží pospolu. Rádi vás u nás přivítáme v tomto milém předvánočním čase.',
+  //     '<strong>Do závěrečného slosování věnujeme dárkový poukaz na nákup u nás.</strong>'
+  //   ],
+  //   revealDate: "2026-12-13",
+  // },
   {
     name: "Kaplička",
     position: [49.9713981, 14.0603550],
