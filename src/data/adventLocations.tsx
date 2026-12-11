@@ -159,7 +159,6 @@ export const adventLocations: AdventLocation[] = [
     number: 11,
     description: ['V galanterii (švadlence) na Husově náměstí najdete nepřeberné množství potřeb pro <strong>šití, pletení, háčkování i další tvoření.</strong>',
       'Aktuálně si můžete vybrat i <strong>vánoční ubrusy, stuhy a další zboží s vánoční tématikou.</strong>',
-      'Pro každého luštitele Sousedského adventního kalendáře máme u pokladny připravený malý dárek.',
       '<strong>Do závěrečného slosování věnujeme poukázku na zboží z našeho obchodu.</strong>'
     ],
     revealDate: "2026-12-11",
