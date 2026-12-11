@@ -171,7 +171,7 @@ export const adventLocations: AdventLocation[] = [
       'Hostinský Jan Zykán udělal z hospůdky místo, kam na debaty jezdí špičky české vědy, žurnalistiky i politiky. ',
       'Vaří z regionálních surovin a drží se poctivého pohostinství.',
       'Kulturní akce dělá většinou zadarmo - dobrovolné vstupné posílá na charitu.',
-      '<strong>Dvanáctku najdete, i když je hospůdka zavřená</strong>. Hledejte u rozsvíceného symbolu Vánoc. Okénko otevřete, opište písmeno a okénko opět zavřete a vraťte na místo, aby ho našli i ostatní pátrači. '
+      '<strong>Dvanáctku najdete, i když je hospůdka zavřená</strong>. Je v její těsné blízkosti. Hledejte u rozsvíceného <strong>symbolu Vánoc</strong>. Okénko otevřete, opište písmeno a okénko opět zavřete a vraťte na místo, aby ho našli i ostatní pátrači. '
     ],
     revealDate: "2026-12-12",
   },
