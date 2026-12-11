@@ -167,11 +167,11 @@ export const adventLocations: AdventLocation[] = [
     name: "U Krobiána",
     position: [49.9608861, 14.1304069],
     number: 12,
-    description: ['Legendární hospůdka v srdci Českého Krasu, v krásné berounské čtvrti jménem Hostím.',
-      'Hostinský Jan Zykán udělal z hospůdkymísto, kam na debaty jezdí špičky české vědy, žurnalistiky i politiky. ',
+    description: ['<strong>Legendární hospůdka v srdci Českého Krasu, v krásné berounské čtvrti jménem Hostím.</strong>',
+      'Hostinský Jan Zykán udělal z hospůdky místo, kam na debaty jezdí špičky české vědy, žurnalistiky i politiky. ',
       'Vaří z regionálních surovin a drží se poctivého pohostinství.',
       'Kulturní akce dělá většinou zadarmo - dobrovolné vstupné posílá na charitu.',
-      'Číslo a písmenko hledejte v blízkém okolí hospůdky. Je umístěno tak, aby se k němu dalo dostat, i když je hospůdka zavřená'
+      '<strong>Dvanáctku najdete, i když je hodpůdka zavřená</strong>. Hledejte u rozsvíceného symbolu Vánoc. Okénko otevřete, opište písmeno a okénko opět zavřete a vraťte na místo, aby ho našli i ostatní pátrači. '
     ],
     revealDate: "2026-12-12",
   },
