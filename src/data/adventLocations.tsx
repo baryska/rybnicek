@@ -179,13 +179,10 @@ export const adventLocations: AdventLocation[] = [
     name: "Barrande",
     position: [49.9651383, 14.0723844],
     number: 13,
-    description: ['Španělsko je naší vášní. Milujeme jeho otevřenost a vstřícnost, způsob stravování a hlavně vína. <strong>Kousek Španělska</strong> chceme nabídnout i vám v centru Berouna.',
-      'Dovážíme na český trh <strong>vína od menších, především rodinných vinařství z 15 vinařských oblastí Španělska</strong>. Jsme specialisté na Španělsko a je pro nás důležité znát prostředí i podmínky, ve kterých víno vzniklo.',
-      'Kromě vína nabízíme i točené pivo z pivovaru Trilobit. K pivu a vínu máme naše <strong>originální Tapas</strong>.',
-      'Každá část Španělska má svá typická tapas v závislosti na surovinách a zvyku. Mohou to být mističky, variace na bagetě či na špejli. V Barrande používáme styl, který je nám ze Španělska nejbližší, především oblastí Aragon, La Rioja, či Baskicka, kde se nazývají Pintxos.',
-      'V den, kdy rozsvítíme číslo adventního kalendáře, se u nás od 17.30 koná vánoční besídka s živou hudbou pro všechny naše příznivce!',
-      '<strong>Do závěrečného slosování věnujeme poukaz na útratu v Barrande.</strong>'
-
+    description: ['Barrande je malá oáza v centru Berouna na náměstí Joachima Barranda, kde se můžete setkávat s přáteli. Teď v období adventu na svařák a o víkendech u ohniště, kde si můžete opéci buřta. V létě na klidné zahrádce nebo u pravidelných koncertů.',
+      'Majitelé Hanka s Lubošem nabízejí nejenom španělská a moravská výběrová vína nebo čepované pivo Trilobit, ale především originální tapas které sami připravují. V adventni čas jsou připravení poradit s ideálními vinnými dárky.',
+      'V neděli 13.12. se u nich nejenom rozsvítí další číslo adventního kalendáře, ale také bude od 18hod probíhat vánoční koncert pěveckého sboru dětí ze Zdejciny, na který jste srdečně zváni.',
+      'Do slosování darují poukaz na konzumaci či nákup v podniku.',
     ],
     revealDate: "2026-12-13",
   },
