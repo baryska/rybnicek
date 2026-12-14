@@ -195,7 +195,7 @@ export const adventLocations: AdventLocation[] = [
       'Osobním přístupem a názornou ukázkou se snažíme zákazníkům zjednodušit či poradit s nákupy školních i kancelářských potřeb.',
       'Mezi naše speciality patří i <strong>výroba razítek</strong>, které se věnujeme již od roku 1998, tisk vizitek a rozvozy zboží.',
       'V minulém roce jsme otevřeli naši <strong>pobočku v nově rekonstruované nádražní hale Beroun</strong>.',
-      'Přejeme všem krásné prožití vánočních svátků. Hodně zdraví, štěstí, lásky a pohody v novém roce 2026.',
+      'Přejeme všem krásné prožití vánočních svátků. Hodně zdraví, štěstí, lásky a pohody v novém roce 2027.',
     ],
     revealDate: "2026-12-14",
   },
