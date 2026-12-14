@@ -275,7 +275,7 @@ export const adventLocations: AdventLocation[] = [
       'Tou vůbec poslední je <strong>obnovení vodního kola</strong>, které se v mlýnské „lednici“ točí od srpna loňského roku. Není to žádný drobeček, kolo se svojí velikostí řadí mezi ty <strong>největší vodní kola</strong> na spodní vodu v České republice.',
       'Přejeme krásné Vánoce a jen to nejlepší v novém roce!',
     ],
-    revealDate: "2025-12-20",
+    revealDate: "2026-12-20",
   },
    {
     name: "Jaki Sushi House",
