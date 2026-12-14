@@ -214,7 +214,7 @@ export const adventLocations: AdventLocation[] = [
   // },
   {
     name: "Maneo shops",
-    position: [49.9649108, 14.0736175],
+    position: [49.9634831, 14.0718733],
     number: 15,
     description: ['Rodinná firma v samém srdci Berouna provozujeme prodejny MANEO shops, které se specializují na <strong>kvalitní a stylovou módu</strong> pro ženy a muže.',
       'Díky dlouholetým zkušenostem a osobnímu přístupu si získali důvěru stovek spokojených zákazníků, kteří se k nim pravidelně vrací.',
@@ -224,15 +224,15 @@ export const adventLocations: AdventLocation[] = [
     revealDate: "2026-12-15",
   },
   {
-    name: "Muzeum berounské keramiky",
+    name: "Hospic Mezi břehy",
     position: [49.9650175, 14.0720181],
     number: 16,
-    description: ['Muzeum berounské keramiky bylo otevřeno v roce 2015. Představuje renesanční berounskou keramiku a <strong>historii hrnčířství</strong> a zároveň slouží jako živý kulturní prostor pro <strong>výstavy, přednášky a komorní akce.</strong>',
-      'Součástí muzea je <strong>keramická dílna s pecí a hrnčířským kruhem</strong>, kde si děti i dospělí mohou vyzkoušet práci s hlínou v otevřených dílnách, kurzech a workshopech.',
-      'Muzeum navazuje na tradici berounského hrnčířství. Zapomenuté renesanční techniky zdobení se vrátily na výrobky typické berounské keramiky.',
-      'Novodobou berounskou keramiku lze zakoupit v muzeu nebo na tradičních hrnčířských trzích.',
-      'Muzeum sídlí v <strong>Reinovském domě</strong> z počátku 18. století, který navazuje na středověké opevnění a zahrnuje i pozůstatek strážní věže.',
-      'Provozovatelem muzea je Městské kulturní centrum Beroun.'
+    description: ['Šestnácté světlo letos rozsvítíme na Závodí, konkrétně v okně hospice Mezi břehy, protože adventní svícení Berounského rybníčku je nejen o radosti z objevování rozsvícených oken, ale také o <strong>lidské blízkosti, laskavosti a vzájemné pomoci.</strong>',
+      'Tým hospice pomáhá nevyléčitelně nemocným dospělým i dětem prožít závěr života důstojně, v bezpečí vlastního domova a v blízkosti těch, které mají rádi. Odbornou péči, podporu a pomoc poskytuje také jejich rodinám.',
+      'Hospic Mezi břehy věnuje do našeho adventního slosování drobné dárky, za které moc děkujeme.',
+      'A dnes můžete věnovat také vy. Práci hospice můžete podpořit jednorázovým finančním příspěvkem na transparentní účet 123-2371930257/0100. I malý dar může znamenat velkou pomoc.',
+      'Více o činnosti hospice se dozvíte na www.hospicmezibrehy.cz.',
+      'Děkujeme všem, kteří svou každodenní prací přinášejí světlo i do těch nejtěžších životních okamžiků.'
     ],
     revealDate: "2026-12-16",
   },
