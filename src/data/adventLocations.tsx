@@ -277,31 +277,23 @@ export const adventLocations: AdventLocation[] = [
     ],
     revealDate: "2025-12-20",
   },
-  {
-    name: "Barrande",
-    position: [49.9651383, 14.0723844],
+   {
+    name: "Jaki Sushi House",
+    position: [49.9629436, 14.0738667],
     number: 21,
-    description: ['Španělsko je naší vášní. Milujeme jeho otevřenost a vstřícnost, způsob stravování a hlavně vína. <strong>Kousek Španělska</strong> chceme nabídnout i vám v centru Berouna.',
-      'Dovážíme na český trh <strong>vína od menších, především rodinných vinařství z 15 vinařských oblastí Španělska</strong>. Jsme specialisté na Španělsko a je pro nás důležité znát prostředí i podmínky, ve kterých víno vzniklo.',
-      'Kromě vína nabízíme i točené pivo z pivovaru Trilobit. K pivu a vínu máme naše <strong>originální Tapas</strong>.',
-      'Každá část Španělska má svá typická tapas v závislosti na surovinách a zvyku. Mohou to být mističky, variace na bagetě či na špejli. V Barrande používáme styl, který je nám ze Španělska nejbližší, především oblastí Aragon, La Rioja, či Baskicka, kde se nazývají Pintxos.',
-      'V den, kdy rozsvítíme číslo adventního kalendáře, se u nás od 17.30 koná vánoční besídka s živou hudbou pro všechny naše příznivce!',
-      '<strong>Do závěrečného slosování věnujeme poukaz na útratu v Barrande.</strong>'
-
+    description: ['Jaki Sushi je rodinná restaurace, která vznikla z lásky k poctivému, <strong>kvalitnímu sushi a tradiční vietnamské kuchyni.</strong>',
+      'Naše cesta začala v roce 2020, v nelehké době covidu, kdy jsme se rozhodli otevřít naši úplně první pobočku právě v krásném městě Beroun.',
+      'Od začátku jsme věděli, že chceme vytvořit místo, kde se budou lidé cítit příjemně, dobře se nají a rádi se vracet — a díky podpoře místních obyvatel se nám to daří.',
+      'Denně pro vás připravujeme čerstvé sushi, domácí vietnamské speciality, které tvoříme s důrazem na kvalitu a chuť. Jsme hrdí na to, že jako rodinný podnik si držíme osobní přístup a atmosféru, která nás odlišuje.',
+      'Vážíme si každé návštěvy a těšíme se, že vám budeme moci dál servírovat <strong>to nejlepší z naší kuchyně.</strong>',
     ],
     revealDate: "2026-12-21",
   },
   {
-    name: "Bistro U sýkorky",
-    position: [49.9638125, 14.0704561],
+    name: "Šťastná koza",
+    position: [49.9643636, 14.0730267],
     number: 22,
-    description: [
-      '<strong>POZOR, POZOR! 🙏 Ježíšek se nám v Berouně v samém finále kalendáře trochu popletl, má toho už asi taky chudák moc. V bistru U Sýkorky nesvítí 22, ale 23, takže dvacettrojky budou v Berouně hned dvě! 😁 Vyšlo to i tak, že budou jen kousíšek od sebe. Písmenko ale u Sýkorky najdete a do svého kalendáře ho zapište k číslu 22. Moc děkujeme za pochopení, i Ježíšek je jenom člověk ❤️</strong>',
-      'Pár kroků od Plzeňské brány, otevřelo Bistro U Sýkorky, gastronomické pohlazení s atmosférou, která jako by vypadla z malého pařížského podniku nebo z víkendového útočiště kdesi v Normandii.',
-      'Bistro je osobním projektem Petry Sýkorové, původem interiérove designerky a ženy s jasnou představou o tom, jak má chutnat i působit místo, kam se lidé rádi vracejí.',
-      'O kuchyni se stará zkušený kuchař Lukáš Holý, který má cit pro jednoduchost a čisté chutě, přitom však nechybí jemné moderní doteky. V kuchyni se pravidelně střídá se svým kolegou Jakubem Snebergerem, jehož přístup je stejně poctivý a osobitý.',
-      'Bistro nabízí především snídaně a brunche - má otevřeno od 8 do 16:30. '
-    ],
+    description: [],
     revealDate: "2026-12-22",
   },
   {
