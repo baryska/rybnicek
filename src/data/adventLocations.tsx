@@ -262,7 +262,13 @@ export const adventLocations: AdventLocation[] = [
     name: "Pivotéka U pivních turistů",
     position: [49.9638153, 14.0708039],
     number: 19,
-    description: [],
+    description: ['Za malou berounskou pivotékou stojí příběh tří kamarádů – Petra, Filipa a Jakuba, které spojuje vášeň pro objevování piv a návštěvy pivovarů.',
+      'Petr, zakladatel pivotéky, strávil více než deset let prací v pivovarnictví, než se rozhodl splnit si svůj dlouholetý sen o vlastním obchůdku. A 1. srpna 2026 se tento sen stal skutečností.',
+      'V pivotéce najdete piva z malých pivovarů z celé republiky, od klasických ležáků až po netradiční a experimentální speciality.',
+      'Máme radost, že se i tento nový berounský podnik zapojil do adventního svícení Berounského rybníčku.',
+      'Petrovi přejeme, aby se jeho splněnému snu dařilo a aby si jeho obchůdek našel své věrné zákazníky. Právě takové malé podniky s osobním příběhem dávají našemu městu jeho jedinečný charakter.',
+      'Do slosování věnuje pivotéka poukázku na nákup.'
+    ],
     revealDate: "2026-12-19",
   },
   {
