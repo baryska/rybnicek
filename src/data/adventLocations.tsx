@@ -285,7 +285,6 @@ export const adventLocations: AdventLocation[] = [
       'Je to již více než <strong>100 let</strong>, kdy manželé Zajíčkovi mlýn koupili. V průběhu této doby se zde stalo mnoho událostí, o kterých bychom Vám chtěli vyprávět.',
       'Tou vůbec poslední je <strong>obnovení vodního kola</strong>, které se v mlýnské „lednici“ točí od srpna loňského roku. Není to žádný drobeček, kolo se svojí velikostí řadí mezi ty <strong>největší vodní kola</strong> na spodní vodu v České republice.',
       'Ve mlýně už udělali spoustu práce tak, aby byl v podobě, jakou má dnes. Něco mlýnu ale přece jen chybí. Vodník! U mistra řezbáře už v pořadníku vystoupal vysoko, jen chybí ještě nějaký čas a případně i drobný příspěvek od vás. My z Rybníčku úplně rozumíme tomu, že vodník je potřeba ✨ 🐟✨. Proto vám dáváme vědět, že mlýnu k vodníkovi muzeze pomoci i vy … a možná příští Vánoce.',
-      'Přejeme krásné Vánoce a jen to nejlepší v novém roce!',
     ],
     revealDate: "2026-12-20",
   },
