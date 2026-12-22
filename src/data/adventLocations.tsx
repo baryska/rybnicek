@@ -320,7 +320,7 @@ export const adventLocations: AdventLocation[] = [
       'Už víte? A kdyby ne, ještě můžeme donapovědět, že název čtvrti také může připomínat jedno roční období.',
       'Až jméno čtvrti budete mít, doplňte do tajenky <strong>čtvrté  písmeno z názvu.</strong>',
     ],
-    revealDate: "2026-12-22",
+    revealDate: "2026-12-23",
   },
   {
     name: "Radnice",
