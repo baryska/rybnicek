@@ -316,11 +316,11 @@ export const adventLocations: AdventLocation[] = [
     position: [49.9473636, 14.0652808],
     number: 23,
     description: ['Protože už jsme byli v odlehlejších čtvrtích Berouna jako je Hostim nebo Zdejcina, dnes je nápověda schovaná v názvu dalšího místa.',
-      'Podle významného českého jazykovědce Antonína Profouse vznikla všechna místní jména, jajo je to v Berouně  přesmyknutím souhlásek původního názvu Rájov, který znamenal Rájův dvůr. ',
+      'Podle významného českého jazykovědce Antonína Profouse vznikla všechna místní jména, jako je to v Berouně, přesmyknutím souhlásek původního názvu Rájov, který znamenal Rájův dvůr. ',
       'Už víte? A kdyby ne, ještě můžeme donapovědět, že název čtvrti také může připomínat jedno roční období.',
       'Až jméno čtvrti budete mít, doplňte do tajenky <strong>čtvrté  písmeno z názvu.</strong>',
     ],
-    revealDate: "2026-12-23",
+    revealDate: "2026-12-22",
   },
   {
     name: "Radnice",
