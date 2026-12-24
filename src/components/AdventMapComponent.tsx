@@ -68,7 +68,8 @@ const AdventMapComponent = ({ currentDate }: AdventMapComponentProps) => {
   };
 
   // Correct order of locations for the solution
-  const correctOrder = [6, 13, 15, 5, 10, 16, 20, 12, 18, 3, 14, 9, 2, 7, 4, 22, 1, 8, 21, 17, 19, 23, 11, 24];
+  // Tajenka: SVĚTLO SPOJUJE NAŠE SOUSEDY
+  const correctOrder = [1, 7, 9, 19, 13, 4, 6, 11, 15, 2, 8, 18, 3, 5, 14, 12, 17, 20, 23, 21, 24, 22, 10, 16];
 
   // The correct order is revealed on Christmas Eve, i.e. once window 24 is visible
   const isOrderRevealed = visibleLocations.some((loc) => loc.number === 24);
