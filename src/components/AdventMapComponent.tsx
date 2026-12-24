@@ -284,22 +284,29 @@ const AdventMapComponent = ({ currentDate }: AdventMapComponentProps) => {
 
             <div className={styles.collectedLettersGrid}>
               {(showSortedLetters
-                ? correctOrder
-                    .filter(locationNumber => collectedLetters[locationNumber] !== undefined)
-                    .map(locationNumber => visibleLocations.find(loc => loc.number === locationNumber))
-                    .filter((loc): loc is AdventLocation => loc !== undefined)
+                ? correctOrder.map((locationNumber) => ({
+                    number: locationNumber,
+                    name: visibleLocations.find((loc) => loc.number === locationNumber)?.name ?? "",
+                  }))
                 : visibleLocations
                     .filter((loc) => collectedLetters[loc.number])
                     .sort((a, b) => a.number - b.number)
-              ).map((loc) => (
-                <div key={loc.number} className={styles.collectedLetterItem}>
-                  <div className={styles.collectedLetterNumber}>{loc.number}</div>
-                  <div className={styles.collectedLetterBox}>
-                    {collectedLetters[loc.number]}
+              ).map((loc) => {
+                const letter = collectedLetters[loc.number];
+                return (
+                  <div key={loc.number} className={styles.collectedLetterItem}>
+                    <div className={styles.collectedLetterNumber}>{loc.number}</div>
+                    <div
+                      className={styles.collectedLetterBox}
+                      style={letter ? undefined : { borderStyle: 'dashed', opacity: 0.6 }}
+                      title={letter ? undefined : 'Písmeno z tohoto okna zatím chybí'}
+                    >
+                      {letter}
+                    </div>
+                    <div className={styles.collectedLetterName}>{loc.name}</div>
                   </div>
-                  <div className={styles.collectedLetterName}>{loc.name}</div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         )}
